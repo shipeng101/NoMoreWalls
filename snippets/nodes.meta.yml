@@ -116,7 +116,7 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- name: 10|🇯🇵 日本|@ripaojiedian
+- name: 10|🇯🇵 日本1|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -188,37 +188,50 @@ proxies:
   reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: c6b71ca78e0b8edf
-  server: 191.223.39.246
+  server: 191.223.39.187
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
-- flow: xtls-rprx-vision
-  name: 10,11|日本2|@ripaojiedian
-  network: tcp
+  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+- name: 10|🇯🇵 日本2|@ripaojiedian
+  network: ws
   port: 443
   reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.2.129
-  servername: www.17173.com
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  server: 139.162.91.137
+  servername: itunes.apple.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
-  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- name: 10,11|新加坡|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - flow: xtls-rprx-vision
-  name: 10,11|新加坡|@ripaojiedian
+  name: 10,11|新加坡2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: d775f62d2182fd20
-  server: 107.149.188.172
+  server: 107.149.188.44
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
@@ -226,14 +239,29 @@ proxies:
   type: vless
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-- auth: WYkP20f6ry2XbFsvQV1T4PPR
-  name: 10|🇸🇬 新加坡2|@ripaojiedian
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  port: 50000
-  server: 13.214.136.57
+- flow: xtls-rprx-vision
+  name: 10,11|台湾4|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 104.192.82.14
+  servername: www.17173.com
   skip-cert-verify: true
-  sni: sg-transit-2.nebulacloud.win
-  type: hysteria2
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 47a3fa93-16a5-4134-bb22-c3ce7a2a9205
+- name: 10,11|日本|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
 - flow: xtls-rprx-vision
   name: 10,11|韩国|@ripaojiedian
@@ -242,14 +270,14 @@ proxies:
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: bd4d01addd9e9d51
-  server: 107.149.126.52
+  server: 107.149.126.23
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
 - flow: ''
   name: 11|日本3|@ripaojiedian
   network: ws
@@ -315,7 +343,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: 11|日本|@ripaojiedian
+  name: 11|日本1|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -358,6 +386,22 @@ proxies:
   tls: false
   type: vless
   uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 11|日本2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
   ws-opts:
     headers:
       Host: itunes.apple.com
