@@ -19,8 +19,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 10,11|美国5|@ripaojiedian
-  network: tcp
+- name: 10|🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
   port: 22301
   server: 38.106.19.247
@@ -136,20 +135,22 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: ''
-  name: 11|美国4|@ripaojiedian
+  name: 11|美国1|@ripaojiedian
   network: ws
   port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
-  skip-cert-verify: true
-  tls: true
+  reality-opts:
+    public-key: sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg
+    short-id: d9624900
+  server: 172.235.58.87
+  servername: itunes.apple.com
+  tls: false
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
   ws-opts:
     headers:
-      Host: anecdotal-part.video-streams.org
+      Host: itunes.apple.com
     path: '%2Fws'
 - name: 12|US_speednode_0170
   port: 443

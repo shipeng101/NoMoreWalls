@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|香港3|@ripaojiedian
+  name: 10,11|香港2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -14,4 +14,4 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
+  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
