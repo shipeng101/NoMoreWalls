@@ -15,21 +15,6 @@ proxies:
   type: vless
   udp: true
   uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- name: 10|🇸🇬 新加坡3|@ripaojiedian
-  network: ws
-  port: 20499
-  server: 129.150.32.12
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  ws-opts:
-    headers:
-      Host: 129.150.32.12
-    path: /
-    v2ray-http-upgrade: false
 - name: 12|SG_speednode_0125
   port: 443
   server: 185.250.38.137
