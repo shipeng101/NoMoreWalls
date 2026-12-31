@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|香港2|@ripaojiedian
+  name: 10,11|香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -14,4 +14,36 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  name: 10|🇭🇰 香港2|@ripaojiedian
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: /FireflyIsTrue
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  flow: ''
+  name: 11|香港2|@ripaojiedian
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: '%2FFireflyIsTrue'

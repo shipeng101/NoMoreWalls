@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|新加坡2|@ripaojiedian
+  name: 10,11|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -14,7 +14,7 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
 - name: 12|SG_speednode_0125
   port: 443
   server: 185.250.38.137

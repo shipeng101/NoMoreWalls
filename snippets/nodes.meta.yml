@@ -170,21 +170,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- flow: xtls-rprx-vision
-  name: 10,11|日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.50
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
 - name: 10|🇺🇸 美国1|@ripaojiedian
   network: ws
   port: 443
@@ -205,7 +190,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
-  name: 10,11|香港2|@ripaojiedian
+  name: 10,11|香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -218,22 +203,58 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-- flow: xtls-rprx-vision
-  name: 10,11|韩国|@ripaojiedian
-  network: tcp
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  name: 10|🇭🇰 香港2|@ripaojiedian
+  network: ws
   port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: /FireflyIsTrue
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 10|🇰🇷 韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 10|🇰🇷 韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
   name: 10,11|台湾|@ripaojiedian
   network: tcp
@@ -248,9 +269,38 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
+  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
+- name: 10|🇹🇼 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 10,11|美国4|@ripaojiedian
+  network: ws
+  port: '443'
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
 - flow: xtls-rprx-vision
-  name: 10,11|新加坡2|@ripaojiedian
+  name: 10,11|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -263,7 +313,41 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
+- client-fingerprint: firefox
+  name: 10|🇺🇸 美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 10|🇯🇵 日本6|@ripaojiedian
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - flow: ''
   name: 11|美国|@ripaojiedian
   network: ws
@@ -424,6 +508,93 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: firefox
+  flow: ''
+  name: 11|香港2|@ripaojiedian
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: '%2FFireflyIsTrue'
+- client-fingerprint: firefox
+  flow: ''
+  name: 11|韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: ''
+  name: 11|韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: '%2F'
+- name: 11|台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: '%2Fimages'
+- client-fingerprint: firefox
+  flow: ''
+  name: 11|美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: ''
+  name: 11|日本6|@ripaojiedian
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: '%2F'
 - name: 12|CA_speednode_0001
   port: 443
   server: 142.44.210.129
