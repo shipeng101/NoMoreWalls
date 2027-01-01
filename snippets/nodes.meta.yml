@@ -473,30 +473,30 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: '%2F'
-- name: 12|CA_speednode_0001
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|DE_speednode_0002
+- name: 12|DE_speednode_0001
   port: 443
   server: 213.109.163.119
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|DE_speednode_0003
+- name: 12|DE_speednode_0002
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|DE_speednode_0004
-  port: 443
-  server: 176.94.74.21
+- name: 12|DK_speednode_0003
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|DK_speednode_0004
+  port: 9002
+  server: 158.173.154.3
   skip-cert-verify: true
   tls: true
   type: http
@@ -510,19 +510,12 @@ proxies:
   udp: true
 - name: 12|DK_speednode_0006
   port: 9002
-  server: 158.173.154.1
+  server: 158.173.154.5
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|DK_speednode_0007
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|DK_speednode_0009
+- name: 12|DK_speednode_0008
   password: None
   port: 9002
   server: 158.173.154.4
@@ -530,14 +523,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 12|DK_speednode_0010
-  port: 9002
-  server: 158.173.154.5
+- name: 12|FR_speednode_0009
+  port: 443
+  server: 82.66.235.221
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|FR_speednode_0011
+- name: 12|FR_speednode_0010
   password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
   port: 443
   server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
@@ -545,23 +538,7 @@ proxies:
   type: http
   udp: true
   username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-- name: 12|FR_speednode_0012
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|NL_speednode_0014
-  password: 'null'
-  port: 443
-  server: 103.97.88.154
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|NL_speednode_0015
+- name: 12|NL_speednode_0012
   password: 'null'
   port: 443
   server: 185.140.209.235
@@ -570,42 +547,16 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|NL_speednode_0028
+- name: 12|NL_speednode_0020
   password: 'null'
   port: 9002
-  server: 84.17.47.146
+  server: 84.17.47.150
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 12|NL_speednode_0029
-  password: None
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|NL_speednode_0033
-  password: 'null'
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|NL_speednode_0032
-  password: None
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|NL_speednode_0034
+- name: 12|NL_speednode_0031
   password: 'null'
   port: 9002
   server: 84.17.47.147
@@ -615,15 +566,41 @@ proxies:
   udp: true
   username: 'null'
 - name: 12|NL_speednode_0030
+  password: None
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|NL_speednode_0025
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|NL_speednode_0028
   password: 'null'
   port: 9002
-  server: 84.17.47.150
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
 - name: 12|NL_speednode_0022
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|NL_speednode_0019
   port: 9002
   server: 84.17.47.124
   skip-cert-verify: true
@@ -637,83 +614,16 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 12|NL_speednode_0031
+- name: 12|NL_speednode_0029
   password: None
   port: 9002
-  server: 84.17.47.148
+  server: 84.17.47.123
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0069
-  password: None
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|RO_speednode_0057
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|RO_speednode_0059
-  password: None
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|RO_speednode_0038
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|RO_speednode_0066
-  password: None
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|RO_speednode_0051
-  password: None
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|RO_speednode_0063
-  password: None
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|RO_speednode_0042
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|RO_speednode_0064
+- name: 12|RO_speednode_0056
   password: 'null'
   port: 9002
   server: 193.176.84.19
@@ -722,7 +632,25 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0073
+- name: 12|RO_speednode_0033
+  password: 'null'
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|RO_speednode_0060
+  password: None
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|RO_speednode_0053
   password: 'null'
   port: 9002
   server: 193.176.84.32
@@ -731,16 +659,15 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0047
-  password: 'null'
+- name: 12|RO_speednode_0051
+  password: None
   port: 9002
-  server: 193.176.84.40
+  server: 193.176.84.27
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 12|RO_speednode_0068
+- name: 12|RO_speednode_0057
   password: None
   port: 9002
   server: 193.176.84.36
@@ -749,16 +676,16 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0065
-  password: None
+- name: 12|RO_speednode_0038
+  password: 'null'
   port: 9002
-  server: 193.176.84.34
+  server: 193.176.84.40
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0067
+- name: 12|RO_speednode_0064
   password: None
   port: 9002
   server: 193.176.84.39
@@ -767,14 +694,63 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0052
+- name: 12|RO_speednode_0048
+  password: None
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|RO_speednode_0050
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|RO_speednode_0042
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|RO_speednode_0061
+  password: None
+  port: 9002
+  server: 193.176.84.38
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|RO_speednode_0044
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|RO_speednode_0059
+  password: None
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|RO_speednode_0046
   port: 9002
   server: 193.176.84.24
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|RO_speednode_0053
+- name: 12|RO_speednode_0047
   password: None
   port: 9002
   server: 193.176.84.21
@@ -782,8 +758,8 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 12|RO_speednode_0056
-  password: None
+- name: 12|RO_speednode_0049
+  password: 'null'
   port: 9002
   server: 193.176.84.30
   skip-cert-verify: true
@@ -791,7 +767,22 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0070
+- name: 12|RO_speednode_0052
+  port: 9002
+  server: 193.176.84.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|RO_speednode_0055
+  password: None
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|RO_speednode_0063
   password: 'null'
   port: 9002
   server: 193.176.84.17
@@ -800,14 +791,14 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0061
+- name: 12|RO_speednode_0062
   port: 9002
-  server: 193.176.84.29
+  server: 193.176.84.18
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|RO_speednode_0072
+- name: 12|RO_speednode_0065
   password: 'null'
   port: 9002
   server: 193.176.84.16
@@ -816,31 +807,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|RO_speednode_0071
-  port: 9002
-  server: 193.176.84.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|RO_speednode_0074
-  password: None
-  port: 9002
-  server: 193.176.84.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|US_speednode_0098
-  password: None
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0152
+- name: 12|US_speednode_0141
   password: None
   port: 9002
   server: 138.199.35.208
@@ -849,7 +816,16 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|US_speednode_0108
+- name: 12|US_speednode_0075
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0097
   password: None
   port: 9002
   server: 138.199.35.202
@@ -857,25 +833,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 12|US_speednode_0133
-  password: 'null'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0107
-  password: 'null'
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0158
+- name: 12|US_speednode_0144
   password: None
   port: 9002
   server: 138.199.35.211
@@ -884,24 +842,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|US_speednode_0155
-  password: None
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|US_speednode_0127
-  password: None
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0128
+- name: 12|US_speednode_0107
   password: 'null'
   port: 9002
   server: 138.199.35.207
@@ -910,14 +851,25 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|US_speednode_0095
+- name: 12|US_speednode_0127
+  password: 'null'
   port: 9002
-  server: 138.199.35.203
+  server: 138.199.35.201
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|US_speednode_0121
+  username: 'null'
+- name: 12|US_speednode_0100
+  password: 'null'
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0103
   password: 'null'
   port: 9002
   server: 138.199.35.209
@@ -926,115 +878,10 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|US_speednode_0126
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0156
-  password: 'null'
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0119
+- name: 12|US_speednode_0118
   password: None
   port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0135
-  password: 'null'
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0154
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0150
-  password: None
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0159
-  password: None
-  port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|US_speednode_0157
-  password: None
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0144
-  password: None
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0160
-  password: None
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0131
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 12|US_speednode_0142
-  password: None
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 12|US_speednode_0151
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
+  server: 138.199.35.197
   skip-cert-verify: true
   tls: true
   type: http
@@ -1043,12 +890,125 @@ proxies:
 - name: 12|US_speednode_0149
   password: None
   port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|US_speednode_0080
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|US_speednode_0110
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0145
+  password: 'null'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0106
+  password: None
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0137
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0142
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0126
+  password: 'null'
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0132
+  password: None
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0122
+  password: None
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0152
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0138
+  password: None
+  port: 9002
   server: 138.199.35.213
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|US_speednode_0143
+- name: 12|US_speednode_0147
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0146
+  password: None
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|US_speednode_0128
   password: 'null'
   port: 9002
   server: 138.199.35.196
@@ -1057,7 +1017,23 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 12|US_speednode_0161
+- name: 12|US_speednode_0139
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 12|US_speednode_0129
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 12|US_speednode_0148
   password: e4b72b531a2d10900519
   port: 443
   server: 162.243.146.243
@@ -1066,14 +1042,14 @@ proxies:
   type: http
   udp: true
   username: testuser1
-- name: 12|US_speednode_0162
+- name: 12|US_speednode_0151
   port: 443
   server: 3.224.225.34
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 12|US_speednode_0167
+- name: 12|US_speednode_0153
   port: 443
   server: 64.98.50.100
   skip-cert-verify: true
