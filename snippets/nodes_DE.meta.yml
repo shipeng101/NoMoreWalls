@@ -1,4 +1,40 @@
 proxies:
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: 10|🇩🇪 德国|@ripaojiedian
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: /pilot-ws
+    v2ray-http-upgrade: false
+- alpn:
+  - http%2F1.1
+  client-fingerprint: firefox
+  flow: ''
+  name: 11|德国|@ripaojiedian
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: '%2Fpilot-ws'
 - name: 12|DE_speednode_0001
   port: 443
   server: 213.109.163.119
